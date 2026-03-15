@@ -1,0 +1,15 @@
+torch
+torchvision
+numpy
+pandas
+scikit-learn
+gensim
+corus
+spacy
+scipy
+navec
+tqdm
+nltk
+razdel
+pymorphy3 
+pymorphy3-dicts-ru
